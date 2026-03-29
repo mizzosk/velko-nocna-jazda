@@ -1,6 +1,6 @@
 import { DayItinerary, WeatherYear } from './types';
 
-export const TRIP_TITLE = 'Veľká Nočná Jazda';
+export const TRIP_TITLE = 'Veľkonočná Jazda';
 export const TRIP_DATES = '3. – 6. apríla 2026';
 export const TRIP_DESCRIPTION =
   '4-dňová cykloexpedícia Dunajom: Modra (SK) → Győr → Ostrihom → Budapešť a späť do Šenkvíc. Sesterská výprava po EuroVelo 6 – cez Szigetköz, barokové mestá a dunajský ohyb až do srdca Maďarska.';
